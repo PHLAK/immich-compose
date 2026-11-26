@@ -1,4 +1,14 @@
-/.env
-/hwaccel.*.yaml
+# --------------------------------------
+# Application configuration files
+# --------------------------------------
+
 /environment.d/*
-/volumes/*
+/hwaccel.*.yaml
+/.env
+
+# --------------------------------------
+# User-generated files
+# --------------------------------------
+
+/docker-compose.override.yaml
+/docker-compose.override.yml
